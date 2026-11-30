@@ -21,7 +21,29 @@
 ![Configuracion de contabilida en facturacion](capturas/ej2/conf_contable2.png)
 
 
-## Ejercicio 3 - Configuración
+## Ejercicio 3 - Importacion
+
+### Orden de carga
+
+etiquetas.xlsx >> clientes_proveedores.xlsx >> personas_contacto.xlsx >> categorias_producto.xlsx >> productos.xlsx
+
+
+### Lista de contactos
+
+![Lista de contactos](capturas/ej3/contactos.png)
+
+### Lista de productos
+
+![Lista de contactos](capturas/ej3/productos.png)
+
+### Categoria
+
+![Categoria con sus cuentas](capturas/ej3/categoria.png)
+
+### Producto con impuestos y su proveedor
+
+![Producto con impuestos](capturas/ej3/producto_impuestos.png)
+![Producto con proveedor](capturas/ej3/producto_proveedor.png)
 
 ### Errores
 
@@ -47,3 +69,43 @@ El segundo  y tercer error en los impuestos fue porque en el producto de combo t
 Este fue en la misma hoja de productos al arreglar los errores anteriores
 
 Lo que ocurria es que el ultimo producto tenia de tipo "combo", pero no tenia una tabla dedicada para las opciones de combinacion. Lo que hice fue asignarle de tipo "consu" para que se saltara el error, y luego manualmente desde la ficha del producto en Odoo lo cambie a Combinacion y seleccione los articulos que puedan componerlo.
+
+## Ejercicio 4. Numeracion
+
+### Lista de facturas de cliente
+
+![Lista de facturas de cliente](capturas/ej4/lista_facturas.png)
+
+
+## Ejercicio 5. Facturas
+
+
+## Facturas recibidas
+
+### Lista de facturas recibidas
+
+![Lista de facturas recibidas](capturas/ej5/lista_recibidas.png)
+
+
+### Factura en PDF con Recargo de equivalencia
+
+![Factur en PDF con recargo](capturas/ej5/pdf_recargo.png)
+
+### Factura en PDF con intracomunitario
+
+![Factura en PDF con intracomunitario](capturas/ej5/pdf_intracomunitario.png)
+
+### Factura con retencion
+
+![Factura recibida con retencion](capturas/ej5/factura_retencion.png)
+
+## Ejercicio 6. Exportacion y Verificacion
+
+| Modelo | Filas en la hoja | Registros en Odoo | Diferencia y causa |
+| :--- | :---: | :---: | :--- |
+| **Clientes** | 8 | 8 | Ninguna diferencia quitando algunas columnas no incluidas al exportar los datos desde Odoo |
+| **Proveedores** | 5 | 5 | Lo mismo que los clientes |
+| **Personas de contacto** | 12 | 16 | Odoo incluye el usuario interno `Administrator` y `Simplified Invoide Partner`creado por defecto al inicializar la base de datos. Tambien se me añadio Ferreterias Castro y Marta Gomez Fernandez porque cuenta como individuo al filtrar en Contactos |
+| **Productos** | 14 | 17 | Se suman tres productos `DUA Valoracion` que se crean automaticamente por Odoo
+| **Facturas emitidas** | 14 (6 facturas) | 6 *(+ nuevas)* | En la hoja de cálculo cada línea de producto ocupa una fila (14 filas en total), mientras que Odoo agrupa las líneas por documento (6 facturas históricas `F2026-0101` a `F2026-0106`, más las emitidas posteriormente a partir de `F2026-0107`). |
+| **Facturas recibidas** | 8 (5 facturas) | 5 | Al igual que en ventas, la hoja original desglosa 8 filas (una por concepto/producto), mientras que Odoo las consolida en las 5 facturas de proveedor correspondientes. |
