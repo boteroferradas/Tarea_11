@@ -46,29 +46,29 @@ etiquetas.xlsx >> clientes_proveedores.xlsx >> personas_contacto.xlsx >> categor
 ![Producto con proveedor](capturas/ej3/producto_proveedor.png)
 
 ### Errores
+#### Error al importar hoja de Clientes-Proveedores
 
 ![Error de importacion 1](capturas/ej3/error_importacion1.png)
-
-Error al importar hoja de Clientes-Proveedores
 
 En este error, primero mi tabla de excel tenia "A Coruña" en la columna de state, y Odoo no lo reconocia, asi que tuve que cambiarlo a A Coruña(La Coruña)
 
 Y de segundo, los tags de de Cliente y Proveedor no existian en la base de datos, por lo que en el desplegable del error seleccione que se crearan nuevos valores para que Odoo los creara automáticamente.
 
 
-![Error de importacion 2](capturas/ej3/error_importacion1.png)
+#### Error al importar la hoja de productos
 
-Error al importar la hoja de productos
+![Error de importacion 2](capturas/ej3/error_importacion2.png)
 
 El primer error en la Categorias de Producto fue a causa de importar erroneamente las categorias en el ejercicio anterior a este, asi que solo revise esa hoja y la importe de nuevo.
 
 El segundo  y tercer error en los impuestos fue porque en el producto de combo tenia puestos 2 impuestos, tanto el de bienes como servicios en ambas celdas, por lo que al igual que los otros productos, solo le asigne un tipo de impuesto.
 
-![Error de importacion 2](capturas/ej3/error_importacion1.png)
+Al arreglar los anteriores, me saltaba este al intentar importar:
 
-Este fue en la misma hoja de productos al arreglar los errores anteriores
+![Error de importacion 3](capturas/ej3/error_importacion3.png)
 
-Lo que ocurria es que el ultimo producto tenia de tipo "combo", pero no tenia una tabla dedicada para las opciones de combinacion. Lo que hice fue asignarle de tipo "consu" para que se saltara el error, y luego manualmente desde la ficha del producto en Odoo lo cambie a Combinacion y seleccione los articulos que puedan componerlo.
+Lo que ocurria es que el ultimo producto tenia de tipo "combo", pero no tenia una tabla dedicada para las opciones de combinacion. Lo que hice fue asignarle de tipo "consu" para que no saltara el error, y luego manualmente desde la ficha del producto en Odoo lo cambie a Combinacion y seleccione los articulos que lo formaban.
+
 
 ## Ejercicio 4. Numeracion
 
@@ -78,6 +78,10 @@ Lo que ocurria es que el ultimo producto tenia de tipo "combo", pero no tenia un
 
 
 ## Ejercicio 5. Facturas
+
+## Backup
+
+![Backup](capturas/ej5/backup.png)
 
 
 ## Facturas recibidas
@@ -105,9 +109,9 @@ Lo que ocurria es que el ultimo producto tenia de tipo "combo", pero no tenia un
 | :--- | :---: | :---: | :--- |
 | **Clientes** | 8 | 8 | Ninguna diferencia quitando algunas columnas no incluidas al exportar los datos desde Odoo |
 | **Proveedores** | 5 | 5 | Lo mismo que los clientes |
-| **Personas de contacto** | 12 | 16 | Odoo incluye el usuario interno `Administrator` y `Simplified Invoide Partner`creado por defecto al inicializar la base de datos. Tambien se me añadio Ferreterias Castro y Marta Gomez Fernandez porque cuenta como individuo al filtrar en Contactos |
+| **Personas de contacto** | 12 | 16 | Odoo incluye el usuario interno `Administrator` y `Simplified Invoide Partner`creado por defecto al inicializar la base de datos. Tambien se me añadió Ferreterias Castro y Marta Gómez Fernandez porque cuenta como individuo al filtrar en Contactos |
 | **Productos** | 14 | 17 | Se suman tres productos `DUA Valoracion` que se crean automaticamente por Odoo
-| **Facturas emitidas** | 14 (6 facturas) | 6 *(+ nuevas)* | En la hoja de cálculo cada línea de producto ocupa una fila (14 filas en total), mientras que Odoo agrupa las líneas por documento (6 facturas históricas `F2026-0101` a `F2026-0106`, más las emitidas posteriormente a partir de `F2026-0107`). |
+| **Facturas emitidas** | 14 (6 facturas) | 6 | En la hoja de cálculo cada línea de producto ocupa una fila (14 filas en total), mientras que Odoo agrupa las líneas por documento (6 facturas históricas `F2026-0101` a `F2026-0106`, más las emitidas posteriormente a partir de `F2026-0107`). |
 | **Facturas recibidas** | 8 (5 facturas) | 5 | Al igual que en ventas, la hoja original desglosa 8 filas (una por concepto/producto), mientras que Odoo las consolida en las 5 facturas de proveedor correspondientes. |
 
 
@@ -117,10 +121,10 @@ Lo que ocurria es que el ultimo producto tenia de tipo "combo", pero no tenia un
 
 Para ampliar la funcionalidad del ERP he seleccionado el módulo de Proyectos frente a los otros dos propuestos, ya que creo que se alinea mejor con el catálogo de ParguelaPlus, que combina venta de hardware con servicios recurrentes y técnicos (como el mantenimiento informatico mensual y la instalacion y configuracion de equipo), por lo que este módulo permite planificar y hacer seguimiento de estas intervenciones asociadas directamente a cada cliente.
 
-No elegí el modulo de Punto de venta porque la empresea opera principalmente facturando a clientes registrados, por lo que no requiere de un terminal de caja rápida de mostrador, y el modulo de Empleados dependeria de la plantilla que se disponga, por lo que tampoco es mala eleccion, pero actualmente creo que Proyectos seria mas util.
+No elegí el modulo de Punto de venta porque la empresea opera principalmente facturando a clientes registrados, por lo que no requiere de un terminal de caja rápida de mostrador, y el modulo de Empleados dependería de la plantilla que se disponga, por lo que tampoco es mala elección, pero actualmente creo que Proyectos sería mas útil.
 
 ![Proyectos](capturas/ej7/proyecto.png)
 
 ## Declaración de uso de IA:
 
-Se ha utilizado Gemini para dudas puntuales del funcionamiento de Odoo y de resolver errores a la hora de importar los datos desde las hojas de calculo.
+Se ha utilizado Gemini para dudas puntuales del funcionamiento de Odoo y de resolver errores a la hora de importar los datos desde las hojas de cálculo.
