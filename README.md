@@ -109,3 +109,18 @@ Lo que ocurria es que el ultimo producto tenia de tipo "combo", pero no tenia un
 | **Productos** | 14 | 17 | Se suman tres productos `DUA Valoracion` que se crean automaticamente por Odoo
 | **Facturas emitidas** | 14 (6 facturas) | 6 *(+ nuevas)* | En la hoja de cálculo cada línea de producto ocupa una fila (14 filas en total), mientras que Odoo agrupa las líneas por documento (6 facturas históricas `F2026-0101` a `F2026-0106`, más las emitidas posteriormente a partir de `F2026-0107`). |
 | **Facturas recibidas** | 8 (5 facturas) | 5 | Al igual que en ventas, la hoja original desglosa 8 filas (una por concepto/producto), mientras que Odoo las consolida en las 5 facturas de proveedor correspondientes. |
+
+
+## Ejercicio 7. Modulo adicional
+
+### Eleccion y justificacion frente a otras opciones
+
+Para ampliar la funcionalidad del ERP he seleccionado el módulo de Proyectos frente a los otros dos propuestos, ya que creo que se alinea mejor con el catálogo de ParguelaPlus, que combina venta de hardware con servicios recurrentes y técnicos (como el mantenimiento informatico mensual y la instalacion y configuracion de equipo), por lo que este módulo permite planificar y hacer seguimiento de estas intervenciones asociadas directamente a cada cliente.
+
+No elegí el modulo de Punto de venta porque la empresea opera principalmente facturando a clientes registrados, por lo que no requiere de un terminal de caja rápida de mostrador, y el modulo de Empleados dependeria de la plantilla que se disponga, por lo que tampoco es mala eleccion, pero actualmente creo que Proyectos seria mas util.
+
+![Proyectos](capturas/ej7/proyecto.png)
+
+## Declaración de uso de IA:
+
+Se ha utilizado Gemini para dudas puntuales del funcionamiento de Odoo y de resolver errores a la hora de importar los datos desde las hojas de calculo.
