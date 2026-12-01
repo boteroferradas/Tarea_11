@@ -30,7 +30,7 @@ etiquetas.xlsx >> clientes_proveedores.xlsx >> personas_contacto.xlsx >> categor
 
 ### Lista de contactos
 
-![Lista de contactos](capturas/ej3/contactos.png)
+![Lista de contactos](capturas/ej3/contactos1.png)
 
 ### Lista de productos
 
